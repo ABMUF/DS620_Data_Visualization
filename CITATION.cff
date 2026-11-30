@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite this project when referring to the dashboard, analysis, or documentation. Cite SAMA and KAPSARC separately for the source statistics."
+type: software
+title: "Saudi POS Insights: DS620 Data Visualization Project"
+authors:
+  - family-names: "Alzughaibi"
+    given-names: "Mansour"
+  - family-names: "Almoufti"
+    given-names: "Abdulrahman"
+repository-code: "https://github.com/ABMUF/DS620_Data-Visualization-"
+url: "https://github.com/ABMUF/DS620_Data-Visualization-"
+abstract: "An academic Power BI project examining national weekly point-of-sale activity, city concentration, and main-sector differences in Saudi Arabia using a fixed 39-week dataset."
+keywords:
+  - Power BI
+  - Data visualization
+  - Saudi Arabia
+  - Point of sale
+  - DS620
+year: 2026
